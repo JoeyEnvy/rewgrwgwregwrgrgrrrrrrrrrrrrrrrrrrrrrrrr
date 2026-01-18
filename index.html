@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - rewgrwgwregwrgrgrrrrrrrrrrrrrrrrrrrrrrrr</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #e0ffff;
+        }
+        header, footer {
+            width: 100%;
+            padding: 20px;
+            background-color: #4682b4;
+            color: #ffffff;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .faq-section {
+            width: 100%;
+            max-width: 1024px;
+            padding: 20px;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        .faq-item h3 {
+            margin: 0;
+            cursor: pointer;
+        }
+        .faq-item p {
+            display: none;
+            margin: 10px 0 0 0;
+        }
+        .active p {
+            display: block;
+        }
+        @media (max-width: 768px) {
+            .faq-section {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FAQ</h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+</header>
+
+<main class="faq-section">
+    <div class="faq-item">
+        <h3>What is your return policy?</h3>
+        <p>We offer a 30-day return policy on most items. Please keep your receipt for a hassle-free return.</p>
+    </div>
+    <div class="faq-item">
+        <h3>Do you offer international shipping?</h3>
+        <p>Yes, we ship internationally. Shipping costs will vary based on the destination and package weight.</p>
+    </div>
+    <div class="faq-item">
+        <h3>How can I track my order?</h3>
+        <p>You will receive a tracking number once your order has been shipped. Use this number on our website to track your package.</p>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2023 rewgrwgwregwrgrgrrrrrrrrrrrrrrrrrrrrrrrr</p>
+</footer>
+
+<script>
+    document.querySelectorAll('.faq-item h3').forEach(item => {
+        item.addEventListener('click', () => {
+            const parent = item.parentElement;
+            parent.classList.toggle('active');
+        });
+    });
+</script>
+
+</body>
+</html>
